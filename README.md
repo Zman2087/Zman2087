@@ -1,10 +1,4 @@
-### Cybersecurity engineer · secrets management, PAM and DevSecOps
-
-I work on privileged access and secrets management: vaulting, rotation and lifecycle of application secrets, the integrations that let teams use them without handling credentials by hand, and the CI/CD checks that keep it safe. Outside of that I build with AI agents.
-
-**Security:** HashiCorp Vault · CyberArk · IAM · Zero Trust · security as code · SAST, secret and dependency scanning
-**Development:** Java (Spring Boot) · React · TypeScript · Python · Swift · REST APIs · microservices
-**Delivery:** CI/CD · pipeline automation · automated testing · Docker
+### Building with AI agents
 
 **Certified:** HashiCorp Vault Associate (002) · AWS Certified AI Practitioner
 
